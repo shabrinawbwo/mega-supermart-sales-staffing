@@ -93,11 +93,11 @@ These are proposed actions, not achieved results.
 - This is an individual project; no teammates contributed.
 
 ## How to reproduce or review
-See [reproduction steps](docs/reproduce.md).
+See [reproduction steps](Reproduce.md).
 - Report: [`reports/Shabrina_Wibowo_Task2_Report.pdf`](Shabrina_Task 2 Report.pdf)
 - SQL: [`sql/`](sql/) (scripts 01 to 06)
 - Dashboard: [Tableau Public](https://public.tableau.com/views/task2_17953829718600/Dashboard1)
-- Raw data is not publicly available. See [`data/README.md`](data/README.md).
+- Raw data is not publicly available. See [`data/README.md`](data-README.md).
 
 ## What I improved after feedback
 **Feedback received** (written feedback on the Task 2 submission). The reviewer called it a strong SQL-led submission with good reconciliation and useful insight, and asked for these improvements:
