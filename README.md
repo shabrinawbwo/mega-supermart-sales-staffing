@@ -94,8 +94,14 @@ These are proposed actions, not achieved results.
 
 ## How to reproduce or review
 See [reproduction steps](Reproduce.md).
-- Report: [`reports/Shabrina_Wibowo_Task2_Report.pdf`](Shabrina_Task 2 Report.pdf)
-- SQL: [`sql/`](sql/) (scripts 01 to 06)
+- Report: [`reports/Task 2_Report`](Shabrina_Task_2_Report.pdf)
+- SQL: [`sql/importing`](shabrina_1_importing_file.sql)
+[`sql/profiling`](shabrina_2_profiling_data.sql)
+[`sql/cleaning`](shabrina_3_cleaning_data.sql)
+[`sql/metrics`](shabrina_4_metrics.sql)
+[`sql/analysis`](shabrina_5_analysis.sql)
+[`sql/exporting`](shabrina_6_export_fo_dashboard.sql)
+(scripts 01 to 06)
 - Dashboard: [Tableau Public](https://public.tableau.com/views/task2_17953829718600/Dashboard1)
 - Raw data is not publicly available. See [`data/README.md`](data-README.md).
 
